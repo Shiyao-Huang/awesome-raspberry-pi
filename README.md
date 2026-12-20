@@ -168,6 +168,7 @@ The complete collection of (consumer) Raspberry Pi models consist of:
 - [USBAnywhere](https://github.com/oscarlosu-lab/USBAnywhere) - Open-source USB-over-IP server and Windows/Linux/Android client to share unlimited USB devices from a Raspberry Pi over LAN or VPN.
 - [WebStation SYSMON](https://github.com/t0xic0der/sysmon) - An intuitive remotely-accessible system performance monitoring and task management tool for servers  and headless Raspberry Pi setups.
 - [WiFi config generator](https://steveedson.co.uk/tools/wpa/) - Simple tool to generate wpa_supplicant.conf files with wifi settings
+- [XChips](https://xchips.org/) - Open-source edge AI chip LLM inference benchmark covering Raspberry Pi 5, Hailo-10H AI HAT+ 2, RK3588, Jetson, and 78 other SoCs across 15 models with explicit quantization and Pure AR vs. MTP separation.
 
 ## Projects
 
